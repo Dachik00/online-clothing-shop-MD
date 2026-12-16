@@ -10,6 +10,8 @@ The website is built using HTML, CSS, and SASS (SCSS).
 
 Figma Design: E-commerce Website Template
 
+https://www.figma.com/design/aSvHycngUs1IWNIDQz5Ed7/E-commerce-Website-Template--Freebie---Community-?node-id=0-1&p=f&t=OdLABmaWPVqY1BCf-0
+
 🛠️ Technologies Used
 
 HTML5 – For website structure.

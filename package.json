@@ -1,0 +1,25 @@
+{
+  "name": "online-clothing-shop-MD",
+  "version": "1.0.0",
+  "description": "E-commerce Website",
+  "main": "index.js",
+  "scripts": {
+    "build": "sass scss/main.scss assets/css/main.css",
+    "compile": "sass --watch scss/main.scss:assets/css/main.css"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dachik00/online-clothing-shop-MD.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Dachik00/online-clothing-shop-MD/issues"
+  },
+  "homepage": "https://github.com/Dachik00/online-clothing-shop-MD#readme",
+  "devDependencies": {
+    "sass": "^1.109.0"
+  }
+}
