@@ -1,0 +1,111 @@
+@use "../atributes/mixins" as *;
+@use "../atributes/variables" as *;
+@use "../atributes/typography" as *;
+
+
+.promo-bar {
+    position: relative;
+    @include d-flex;
+    @include juctify-center;
+    @include align-center;
+    font-family: $font-satoshi;
+    padding-block: 10px;
+    background-color: $secondary-bg;
+    gap: 5px;
+
+    p {
+        color: $main-light;
+        font-size: $font-14;
+
+        a {
+            color: $main-light;
+            font-size: $font-14;
+            text-decoration: underline;
+        }
+    }
+
+    button {
+        position: absolute;
+        cursor: pointer;
+        right: 103px;
+        background: none;
+        border: none;
+        color: $main-light;
+        font-size: $font-36;
+    }
+
+}
+
+.container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+header.main-header {
+    margin-top: 37px;
+    @include d-flex;
+    @include align-center;
+    gap: 40px;
+
+    .burger-menu{
+        display: none;
+    }
+
+    .logo {
+        a {
+            font-family: $font-integra;
+            color: $secondary-bg;
+            font-size: $font-32;
+            font-weight: $fw-bold;
+        }
+    }
+
+    nav {
+        ul {
+            @include d-flex;
+            @include align-center;
+            font-family: $font-satoshi;
+            gap: 24px;
+
+            li {
+                a {
+                    color: $secondary-bg;
+
+                    span {
+                        cursor: pointer;
+                        margin-left: 5px;
+                    }
+                }
+            }
+        }
+    }
+
+    form.search-bar {
+        position: relative;
+        @include d-flex;
+        @include align-center;
+        gap: 13px;
+
+        svg {
+            position: absolute;
+            left: 12px;
+            cursor: pointer;
+        }
+
+        input {
+            background-color: $input-bg;
+            width: 477px;
+            border-radius: 60px;
+            padding: 12px 20px;
+            border: none;
+            outline: none;
+            padding-left: 48px;
+        }
+    }
+
+    .header-actions {
+        @include d-flex;
+        gap: 17px;
+    }
+}

@@ -1,0 +1,19 @@
+// atributes//////////////////////////////////////////
+
+@use "./atributes/mixins";
+@use "./atributes/typography";
+@use "./atributes/variables";
+
+
+// reset////////////////////////////////////////
+
+@use "./atributes/reset";
+
+
+
+
+// layout////////////////////////////////////
+
+@use "./sections/header";
+@use "./sections/section";
+@use "./sections/footer";
