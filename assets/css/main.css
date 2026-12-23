@@ -152,6 +152,19 @@ table {
   border-spacing: 0;
 }
 
+.container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.container-secondary {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
 .promo-bar {
   position: relative;
   display: flex;
@@ -182,16 +195,11 @@ table {
   font-size: 36px;
 }
 
-.container {
-  max-width: 1200px;
-  width: 100%;
-  margin: 0 auto;
-}
-
 header.main-header {
   margin-top: 37px;
   display: flex;
   align-items: center;
+  padding-bottom: 20px;
   gap: 40px;
 }
 header.main-header .burger-menu {
@@ -239,6 +247,129 @@ header.main-header form.search-bar input {
 header.main-header .header-actions {
   display: flex;
   gap: 17px;
+}
+
+section {
+  background-color: #F2F0F1;
+  overflow-x: hidden;
+  padding-block: 0;
+}
+section .hero-wrapper {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 20px;
+  padding-block: 0;
+}
+section .hero-wrapper .hero-left {
+  display: flex;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding-block: 80px 90px;
+  flex: 0 0 577px;
+}
+section .hero-wrapper .hero-left h1 {
+  font-family: "Archivo Black", sans-serif;
+  max-width: 577px;
+  font-size: 64px;
+  line-height: 1;
+}
+section .hero-wrapper .hero-left p {
+  font-family: "Satoshi", sans-serif;
+  color: rgba(0, 0, 0, 0.6);
+  max-width: 545px;
+  width: 100%;
+  line-height: 22px;
+}
+section .hero-wrapper .hero-left a {
+  font-family: "Satoshi", sans-serif;
+  padding: 18px 54px;
+  background-color: #000000;
+  color: white;
+  width: 210px;
+  text-align: center;
+  border-radius: 62px;
+}
+section .hero-wrapper .hero-left ul.hero-stats {
+  display: flex;
+  align-items: center;
+  margin-top: 16px;
+}
+section .hero-wrapper .hero-left ul.hero-stats li.stat-item {
+  display: flex;
+  display: flex;
+  flex-direction: column;
+  border-right: 2px solid rgba(0, 0, 0, 0.1);
+  padding-right: 32px;
+  margin-right: 32px;
+}
+section .hero-wrapper .hero-left ul.hero-stats li.stat-item:last-child {
+  border-right: none;
+  margin-right: 0;
+  padding-right: 0;
+}
+section .hero-wrapper .hero-left ul.hero-stats li.stat-item span.stat-number {
+  font-family: "Satoshi", sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 120%;
+}
+section .hero-wrapper .hero-left ul.hero-stats li.stat-item span.stat-label {
+  font-family: "Satoshi", sans-serif;
+  color: rgba(0, 0, 0, 0.6);
+  white-space: nowrap;
+}
+section .hero-wrapper .hero-right {
+  position: relative;
+  flex: 1;
+  min-height: 580px;
+}
+section .hero-wrapper .hero-right .hero-star {
+  position: absolute;
+  z-index: 2;
+  pointer-events: none;
+}
+section .hero-wrapper .hero-right .hero-star--small {
+  width: 56px;
+  height: 56px;
+  left: 9%;
+  top: 45%;
+}
+section .hero-wrapper .hero-right .hero-star--large {
+  width: 104px;
+  height: 104px;
+  right: -15px;
+  top: 13%;
+}
+section .hero-wrapper .hero-right .hero-image {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -20px;
+  right: -50px;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+section .hero-wrapper .hero-right .hero-image img {
+  display: block;
+  width: 100%;
+  height: 90%;
+  object-fit: cover;
+  object-position: 90% bottom;
+  transform: translateY(70px);
+}
+
+section.brands {
+  background-color: #000000;
+}
+section.brands .brand-logo-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 106px;
+  padding-block: 24px;
 }
 
 /*# sourceMappingURL=main.css.map */

@@ -1,7 +1,7 @@
 @use "../atributes/mixins" as *;
 @use "../atributes/variables" as *;
 @use "../atributes/typography" as *;
-
+@use "../atributes/container" as *;
 
 .promo-bar {
     position: relative;
@@ -36,16 +36,13 @@
 
 }
 
-.container {
-    max-width: 1200px;
-    width: 100%;
-    margin: 0 auto;
-}
+
 
 header.main-header {
     margin-top: 37px;
     @include d-flex;
     @include align-center;
+     padding-bottom: 20px;
     gap: 40px;
 
     .burger-menu{
