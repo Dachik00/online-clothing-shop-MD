@@ -5,7 +5,7 @@
 
 
 
-section {
+section.hero-section {
     background-color: $primary-bg;
     overflow-x: hidden;
     padding-block: 0;
@@ -33,7 +33,7 @@ section {
 
             p {
                 font-family: $font-satoshi;
-                color: rgba(#000000, 0.6);
+                color: $main-text;
                 max-width: 545px;
                 width: 100%;
                 line-height: 22px;
@@ -76,7 +76,7 @@ section {
 
                     span.stat-label {
                         font-family: $font-satoshi;
-                        color: rgba(#000000, 0.6);
+                        color: $main-text;
                         white-space: nowrap;
                     }
                 }
@@ -140,5 +140,112 @@ section.brands {
         @include align-center;
         gap: 106px;
         padding-block: 24px;
+    }
+}
+
+section.new-arrivals {
+    &:first-of-type{
+            border-bottom: 2px solid $border-color;
+
+    }
+    .arivals-title {
+        h2 {
+            font-family: $font-integra ;
+            @include d-flex;
+            @include juctify-center;
+            font-size: $font-48;
+            padding-block: 72px 55px;
+        }
+    }
+
+  .article-wrapper {
+        @include grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 10px;
+    }
+
+    article.product-card {
+        font-family: $font-satoshi;
+        padding-bottom: 36px;
+        text-transform: capitalize;
+        
+
+        img {
+            border-radius: 15px;
+            cursor: pointer;
+        }
+
+        h3 {
+            padding-block: 16px 8px;
+            font-weight: $fw-bold;
+            font-size: $font-20;
+        }
+
+        .review {
+            @include d-flex;
+            @include align-center;
+            gap: 5px;
+            margin-bottom: 8px;
+
+            svg:last-of-type {
+                margin-right: 7px;
+
+            }
+
+            p {
+
+
+                span {
+                    color: $footer-text;
+                }
+            }
+
+        }
+
+        p.price {
+            font-size: $font-24;
+            font-weight: $fw-bold;
+            color: $secondary-bg;
+
+            span {
+                color: $footer-text;
+                text-decoration: line-through;
+                text-decoration-color: $footer-text;
+                text-decoration-thickness: 2px;
+            }
+        }
+
+        .discount {
+            @include d-flex;
+            @include align-center;
+            gap: 8px;
+
+            p{
+                @include d-flex;
+                gap:8px
+            }
+            span.discount-badge {
+                font-family: $font-satoshi;
+                color: $discount-badge;
+                font-weight: $fw-medium;
+                padding: 7px 13px;
+                background-color: #ffe0e0;
+                border-radius: 62px;
+            }
+        }
+    }
+
+    button.see-all {
+        @include d-flex;
+        @include juctify-center;
+        cursor: pointer;
+        font-family: $font-satoshi;
+        font-weight:$fw-medium;
+        background:none;
+        margin: 0 auto;
+        border: 1.5px solid #E9E9E9;
+        padding: 15px 80px;
+        border-radius: 62px;
+        margin-bottom: 64px;
     }
 }

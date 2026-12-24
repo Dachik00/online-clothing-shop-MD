@@ -249,19 +249,19 @@ header.main-header .header-actions {
   gap: 17px;
 }
 
-section {
+section.hero-section {
   background-color: #F2F0F1;
   overflow-x: hidden;
   padding-block: 0;
 }
-section .hero-wrapper {
+section.hero-section .hero-wrapper {
   display: flex;
   align-items: stretch;
   justify-content: space-between;
   gap: 20px;
   padding-block: 0;
 }
-section .hero-wrapper .hero-left {
+section.hero-section .hero-wrapper .hero-left {
   display: flex;
   display: flex;
   flex-direction: column;
@@ -269,20 +269,20 @@ section .hero-wrapper .hero-left {
   padding-block: 80px 90px;
   flex: 0 0 577px;
 }
-section .hero-wrapper .hero-left h1 {
+section.hero-section .hero-wrapper .hero-left h1 {
   font-family: "Archivo Black", sans-serif;
   max-width: 577px;
   font-size: 64px;
   line-height: 1;
 }
-section .hero-wrapper .hero-left p {
+section.hero-section .hero-wrapper .hero-left p {
   font-family: "Satoshi", sans-serif;
   color: rgba(0, 0, 0, 0.6);
   max-width: 545px;
   width: 100%;
   line-height: 22px;
 }
-section .hero-wrapper .hero-left a {
+section.hero-section .hero-wrapper .hero-left a {
   font-family: "Satoshi", sans-serif;
   padding: 18px 54px;
   background-color: #000000;
@@ -291,12 +291,12 @@ section .hero-wrapper .hero-left a {
   text-align: center;
   border-radius: 62px;
 }
-section .hero-wrapper .hero-left ul.hero-stats {
+section.hero-section .hero-wrapper .hero-left ul.hero-stats {
   display: flex;
   align-items: center;
   margin-top: 16px;
 }
-section .hero-wrapper .hero-left ul.hero-stats li.stat-item {
+section.hero-section .hero-wrapper .hero-left ul.hero-stats li.stat-item {
   display: flex;
   display: flex;
   flex-direction: column;
@@ -304,45 +304,45 @@ section .hero-wrapper .hero-left ul.hero-stats li.stat-item {
   padding-right: 32px;
   margin-right: 32px;
 }
-section .hero-wrapper .hero-left ul.hero-stats li.stat-item:last-child {
+section.hero-section .hero-wrapper .hero-left ul.hero-stats li.stat-item:last-child {
   border-right: none;
   margin-right: 0;
   padding-right: 0;
 }
-section .hero-wrapper .hero-left ul.hero-stats li.stat-item span.stat-number {
+section.hero-section .hero-wrapper .hero-left ul.hero-stats li.stat-item span.stat-number {
   font-family: "Satoshi", sans-serif;
   font-size: 40px;
   font-weight: 700;
   line-height: 120%;
 }
-section .hero-wrapper .hero-left ul.hero-stats li.stat-item span.stat-label {
+section.hero-section .hero-wrapper .hero-left ul.hero-stats li.stat-item span.stat-label {
   font-family: "Satoshi", sans-serif;
   color: rgba(0, 0, 0, 0.6);
   white-space: nowrap;
 }
-section .hero-wrapper .hero-right {
+section.hero-section .hero-wrapper .hero-right {
   position: relative;
   flex: 1;
   min-height: 580px;
 }
-section .hero-wrapper .hero-right .hero-star {
+section.hero-section .hero-wrapper .hero-right .hero-star {
   position: absolute;
   z-index: 2;
   pointer-events: none;
 }
-section .hero-wrapper .hero-right .hero-star--small {
+section.hero-section .hero-wrapper .hero-right .hero-star--small {
   width: 56px;
   height: 56px;
   left: 9%;
   top: 45%;
 }
-section .hero-wrapper .hero-right .hero-star--large {
+section.hero-section .hero-wrapper .hero-right .hero-star--large {
   width: 104px;
   height: 104px;
   right: -15px;
   top: 13%;
 }
-section .hero-wrapper .hero-right .hero-image {
+section.hero-section .hero-wrapper .hero-right .hero-image {
   position: absolute;
   top: 0;
   bottom: 0;
@@ -353,7 +353,7 @@ section .hero-wrapper .hero-right .hero-image {
   height: 100%;
   overflow: hidden;
 }
-section .hero-wrapper .hero-right .hero-image img {
+section.hero-section .hero-wrapper .hero-right .hero-image img {
   display: block;
   width: 100%;
   height: 90%;
@@ -370,6 +370,91 @@ section.brands .brand-logo-wrapper {
   align-items: center;
   gap: 106px;
   padding-block: 24px;
+}
+
+section.new-arrivals:first-of-type {
+  border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+}
+section.new-arrivals .arivals-title h2 {
+  font-family: "Archivo Black", sans-serif;
+  display: flex;
+  display: flex;
+  justify-content: center;
+  font-size: 48px;
+  padding-block: 72px 55px;
+}
+section.new-arrivals .article-wrapper {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+section.new-arrivals article.product-card {
+  font-family: "Satoshi", sans-serif;
+  padding-bottom: 36px;
+  text-transform: capitalize;
+}
+section.new-arrivals article.product-card img {
+  border-radius: 15px;
+  cursor: pointer;
+}
+section.new-arrivals article.product-card h3 {
+  padding-block: 16px 8px;
+  font-weight: 700;
+  font-size: 20px;
+}
+section.new-arrivals article.product-card .review {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 8px;
+}
+section.new-arrivals article.product-card .review svg:last-of-type {
+  margin-right: 7px;
+}
+section.new-arrivals article.product-card .review p span {
+  color: rgba(0, 0, 0, 0.4);
+}
+section.new-arrivals article.product-card p.price {
+  font-size: 24px;
+  font-weight: 700;
+  color: #000000;
+}
+section.new-arrivals article.product-card p.price span {
+  color: rgba(0, 0, 0, 0.4);
+  text-decoration: line-through;
+  text-decoration-color: rgba(0, 0, 0, 0.4);
+  text-decoration-thickness: 2px;
+}
+section.new-arrivals article.product-card .discount {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+section.new-arrivals article.product-card .discount p {
+  display: flex;
+  gap: 8px;
+}
+section.new-arrivals article.product-card .discount span.discount-badge {
+  font-family: "Satoshi", sans-serif;
+  color: #FF3333;
+  font-weight: 500;
+  padding: 7px 13px;
+  background-color: #ffe0e0;
+  border-radius: 62px;
+}
+section.new-arrivals button.see-all {
+  display: flex;
+  display: flex;
+  justify-content: center;
+  cursor: pointer;
+  font-family: "Satoshi", sans-serif;
+  font-weight: 500;
+  background: none;
+  margin: 0 auto;
+  border: 1.5px solid #E9E9E9;
+  padding: 15px 80px;
+  border-radius: 62px;
+  margin-bottom: 64px;
 }
 
 /*# sourceMappingURL=main.css.map */
